@@ -1,0 +1,1 @@
+2025-08-12 23:13:58,733: Special key pressed: Key.esc
